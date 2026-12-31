@@ -3,3 +3,4 @@
 data/snapshots/
 __pycache__/
 *.pyc
+data/mapped/

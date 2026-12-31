@@ -1,0 +1,15 @@
+[
+  {"lecture_no": 1, "title": "Lecture 01", "keywords": ["llm", "foundation model", "ai engineering", "scaling"]},
+  {"lecture_no": 2, "title": "Lecture 02", "keywords": ["prompt", "evaluation", "benchmark", "reasoning"]},
+  {"lecture_no": 3, "title": "Lecture 03", "keywords": ["fine-tuning", "lora", "qlora", "post-training", "rlhf"]},
+  {"lecture_no": 4, "title": "Lecture 04", "keywords": ["rag", "embedding", "retrieval", "vector"]},
+  {"lecture_no": 5, "title": "Lecture 05", "keywords": ["agent", "tool", "mcp", "workflow"]},
+  {"lecture_no": 6, "title": "Lecture 06", "keywords": ["multimodal", "vision", "audio", "video"]},
+  {"lecture_no": 7, "title": "Lecture 07", "keywords": ["inference", "quantization", "latency", "serving"]},
+  {"lecture_no": 8, "title": "Lecture 08", "keywords": ["cloud", "serverless", "api", "deployment"]},
+  {"lecture_no": 9, "title": "Lecture 09", "keywords": ["security", "guardrail", "alignment", "safety"]},
+  {"lecture_no": 10, "title": "Lecture 10", "keywords": ["data", "synthetic", "curation", "pipeline"]},
+  {"lecture_no": 11, "title": "Lecture 11", "keywords": ["observability", "mlflow", "regression", "monitoring"]},
+  {"lecture_no": 12, "title": "Lecture 12", "keywords": ["enterprise", "governance", "compliance", "cost"]},
+  {"lecture_no": 13, "title": "Lecture 13", "keywords": ["research", "paper", "arxiv", "open weights"]}
+]

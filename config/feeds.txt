@@ -1,0 +1,8 @@
+# AIE 2026 PJT03 candidate RSS/Atom feeds (verify ToS before production)
+https://huggingface.co/blog/feed.xml
+https://openai.com/news/rss.xml
+https://rss.arxiv.org/rss/cs.AI
+https://deepmind.google/blog/feed/basic/
+https://aws.amazon.com/blogs/machine-learning/feed/
+https://techcrunch.com/category/artificial-intelligence/feed/
+https://rsshub.bestblogs.dev/anthropic/news
